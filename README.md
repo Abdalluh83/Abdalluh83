@@ -27,4 +27,4 @@ I build web apps and AI tools, and I teach programming at Future Code Academy. I
 ## Contact
 
 - Email: [abdalluh832004@gmail.com](mailto:abdalluh832004@gmail.com)
-- LinkedIn: [linkedin.com/in/abdalla-abdalla-5b2a6233b](https://linkedin.com/in/abdalla-abdalla-5b2a6233b)
+- LinkedIn: [linkedin.com/in/abdalluh-alaa](https://linkedin.com/in/abdalluh-alaa)
